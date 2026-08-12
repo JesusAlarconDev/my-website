@@ -1,10 +1,17 @@
 export const projects = [
   {
     name: "Mood Tracking App",
-    description: "Mood Tracking App es un proyecto de FrontendMentor para rastrear tu estado de ánimo diario, horas de sueño, reflexiones personales, y llevar una correlación de manera visual e intuitiva. Construida con React 19 y Vite.", 
+    description: "Mood Tracking App es un proyecto de FrontendMentor para rastrear tu estado de ánimo diario, horas de sueño, reflexiones personales, y llevar una correlación de manera visual e intuitiva. Construida con React 19, vite, Mongo y Express.", 
     link: "https://github.com/JesusAlarconDev/Mood-Tracking-App-React-FrontendMentor",
     image: "/img/mood-tracking-app-capture.png",
-    technologies: ["ReactJS", "HTML", "JavaScript", "CSS", "Node.js", "Express", "MongoDB"]
+    technologies: ["MERN", "ReactJS", "HTML", "JavaScript", "CSS", "Node.js", "Express", "MongoDB"]
+  },
+  {
+    name: "Poke App",
+    description: "Bienvenido a mi app de Pokemon, PokeApp. Esta app permite listar a todos los 1025 pokemon desde la 1ra hasta la 9na y última generación. Permite buscarlos, marcar favoritos, y escuchar su descripción de forma similar a como lo hace la pokedex en el anime, diseñado e inspirado en la Pokédex de Kanto.", 
+    link: "https://github.com/JesusAlarconDev/poke-app",
+    image: "/img/poke-app-capture.png",
+    technologies: ["MERN", "ReactJS", "Redux", "Ant Design", "HTML", "JavaScript", "CSS", "Node.js", "Express", "MongoDB"]
   },
   {
     name: "Weather App",
