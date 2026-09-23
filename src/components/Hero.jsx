@@ -45,7 +45,7 @@ const Hero = () => {
                 Email
               </a>
               <a 
-                href="https://drive.google.com/file/d/1MHT-gV7u5spaJOPEzMDcUohvzxsBm1SV/view?usp=sharing" 
+                href="https://drive.google.com/file/d/19g6lEJxUGyEW4qcJFjSB5XI-tazdM8Xt/view?usp=sharing" 
                 target="_blank"
                 className="border-1 border-white text-white px-8 py-3 rounded-full bg-gradient-to-r from-blue-500/10 to-cyan-500/10 backdrop-blur-sm hover:bg-gradient-to-r hover:from-blue-500/20 hover:to-cyan-500/20 hover:border-blue-300 transition-all duration-300 transform hover:scale-105 flex items-center gap-2 font-semibold"
               >
